@@ -4,4 +4,4 @@ To see how it works, you need to:
 1. Run the optuna Thermal Conductivity Equation file.
 2. Run the optuna 2 Thermal Conductivity Equation to verify the results with analytics
 3. To see how it works "head-on" without optuna, you need to open and run the file: Equation of thermal conductivity without optuna.
-There is also a word file that briefly describes how it works. Well, and the saved calculations, for the file: The optuna 2 thermal conductivity equation.
+There are also saved calculations for the file: Optuna 2 thermal conductivity equation.
